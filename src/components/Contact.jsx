@@ -8,9 +8,11 @@ import {
     Github,
     Linkedin,
     Loader2,
-    CheckCircle2
+    CheckCircle2,
+    Palette
 } from 'lucide-react';
 import emailjs from '@emailjs/browser';
+import { SOCIAL_LINKS } from "../constants";
 
 const Contact = () => {
     // Form States
@@ -123,13 +125,16 @@ const Contact = () => {
 
                             {/* Social Links */}
                             <div className="flex gap-4 mt-10">
-                                <a href="https://github.com/Shivangi-Space" target="_blank" rel="noreferrer" className="p-3 bg-slate-800 rounded-full hover:bg-blue-500 transition-colors text-white">
-                                    <Github size={20} />
-                                </a>
-                                <a href="https://linkedin.com/in/shivangi-bangar-392586257/" target="_blank" rel="noreferrer" className="p-3 bg-slate-800 rounded-full hover:bg-blue-500 transition-colors text-white">
-                                    <Linkedin size={20} />
-                                </a>
-                            </div>
+    <a href={SOCIAL_LINKS.github} target="_blank" rel="noreferrer" className="p-3 bg-slate-800 rounded-full hover:bg-blue-500 transition-colors text-white">
+        <Github size={20} />
+    </a>
+    <a href={SOCIAL_LINKS.linkedin} target="_blank" rel="noreferrer" className="p-3 bg-slate-800 rounded-full hover:bg-blue-500 transition-colors text-white">
+        <Linkedin size={20} />
+    </a>
+    <a href={SOCIAL_LINKS.behance} target="_blank" rel="noreferrer" className="p-3 bg-slate-800 rounded-full hover:bg-pink-600 transition-colors text-white" title="My Design Portfolio">
+        <Palette size={20} />
+    </a>
+</div>
                         </motion.div>
 
                         {/* Right side - Form */}

@@ -1,7 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { SKILLS } from "../constants";
-import { Smartphone, Code2, Database, Terminal } from 'lucide-react';
+import { Smartphone, Code2, Database, Terminal, Palette } from 'lucide-react';
 
 const Skills = () => {
 
@@ -9,6 +9,7 @@ const Skills = () => {
         "Mobile": <Smartphone className="text-blue-500" size={20} />,
         "Languages": <Code2 className="text-emerald-500" size={20} />,
         "State & Backend": <Database className="text-purple-500" size={20} />,
+        "Design Tools": <Palette className="text-pink-500" size={20} />,
         "Tools & Dev": <Terminal className="text-orange-500" size={20} />
     };
 

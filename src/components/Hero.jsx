@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Github, Linkedin, Mail, MapPin, ChevronRight, Smartphone, Code2, Database, Layers, Cpu, Globe } from 'lucide-react';
+import { Github, Linkedin, Mail, MapPin, ChevronRight, Smartphone, Code2, Database, Layers, Cpu, Globe, Palette } from 'lucide-react';
+import { SOCIAL_LINKS } from '../constants';
 
 const FloatingIcon = ({ Icon, x, y, delay }) => (
     <motion.div
@@ -81,9 +82,10 @@ const Hero = () => {
                             <span>Indore, MP, India</span>
                         </div>
                         <div className="flex gap-4">
-                            <a href="https://github.com/Shivangi-Space" className="hover:text-blue-400 transition-colors"><Github size={24} /></a>
-                            <a href="https://linkedin.com/in/shivangi-bangar-392586257/" className="hover:text-blue-400 transition-colors"><Linkedin size={24} /></a>
-                            <a href="mailto:bangarshivangi@gmail.com" className="hover:text-blue-400 transition-colors"><Mail size={24} /></a>
+                            <a href={SOCIAL_LINKS.github} target="_blank" className="hover:text-blue-400 transition-colors"><Github size={24} /></a>
+                            <a href={SOCIAL_LINKS.linkedin} target="_blank" className="hover:text-blue-400 transition-colors"><Linkedin size={24} /></a>
+                            <a href={SOCIAL_LINKS.behance} target="_blank" className="hover:text-pink-500 transition-colors" title="Behance Profile"><Palette size={24} /></a>
+                            <a href={`mailto:${SOCIAL_LINKS.email}`} className="hover:text-blue-400 transition-colors"><Mail size={24} /></a>
                         </div>
                     </motion.div>
 
@@ -100,7 +102,7 @@ const Hero = () => {
                         </button>
                         <a
                             href="/shivangi-resume.pdf"
-                            target="_blank"   
+                            target="_blank"
                             rel="noreferrer"
                             download="Shivangi_Bangar_Resume.pdf"
                             className="px-8 py-3 bg-slate-800 hover:bg-slate-700 text-white rounded-full font-medium transition-all border border-slate-700 text-center"

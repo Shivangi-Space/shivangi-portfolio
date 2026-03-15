@@ -2,6 +2,13 @@ import scissor from './assets/scissor.png';
 import karomanage from './assets/karomanage.png';
 import careerImg from './assets/careerImg.png';
 
+export const SOCIAL_LINKS = {
+    github: "https://github.com/Shivangi-Space",
+    linkedin: "https://linkedin.com/in/shivangi-bangar-392586257/",
+    behance: "https://www.behance.net/shivangibangar",
+    email: "bangarshivangi@gmail.com"
+};
+
 export const SKILLS = [
     {
         category: "Mobile",
@@ -33,6 +40,10 @@ export const SKILLS = [
             "REST API's",
             "Zustand"
         ]
+    },
+    {
+        category: "Design Tools", 
+        items: ["Figma", "Adobe XD", "UI/UX Design", "Prototyping", "Wireframing"]
     },
     {
         category: "Tools & Dev",
